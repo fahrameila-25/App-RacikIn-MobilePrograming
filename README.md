@@ -132,3 +132,4 @@ RacikIn/
 | QR code tidak konek | Pastikan satu WiFi, atau pakai `npx expo start --tunnel` |
 | Error Supabase "Invalid API key" | Cek kembali isi file `.env`, pastikan tidak ada spasi tambahan |
 | Foto tidak muncul setelah upload | Pastikan bucket `recipe-photos` sudah dibuat `public` (lihat `supabase/schema.sql`) |
+# App-RacikIn-MobilePrograming
