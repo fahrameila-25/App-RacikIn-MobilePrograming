@@ -1,0 +1,27 @@
+{
+  "expo": {
+    "name": "RacikIn",
+    "slug": "racikin",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "backgroundColor": "#FFFFFF",
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.racikin.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#33401F"
+      },
+      "package": "com.racikin.app"
+    },
+    "web": {},
+    "extra": {
+      "eas": {
+        "projectId": ""
+      }
+    }
+  }
+}
